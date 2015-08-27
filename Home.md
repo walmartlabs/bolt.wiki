@@ -1,3 +1,5 @@
+### Electrode Bolt: Making Building React Components Easier
+
 At @walmartlabs, we've gained major wins by splitting up react components into distributed libraries across git repositories instead of having a monolith. 
 
 Some of those wins are:
