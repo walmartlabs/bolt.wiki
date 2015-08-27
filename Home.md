@@ -42,4 +42,4 @@ If you add scripts to _your project's_ `package.json`, `bolt` will opt for your 
 
 ## Environment Requirements
 
-The Core Web team suggests using `nvm` as your node installation. With `nvm`, your global modules won't be saved to somewhere that requires `sudo`, so you won't ever have to `sudo npm install` something and any CLI tools in your project are added to your `$PATH` so you can use them as first class command line tools.
+The walmartreact team suggests using `nvm` as your node installation. With `nvm`, your global modules won't be saved to somewhere that requires `sudo`, so you won't ever have to `sudo npm install` something and any CLI tools in your project are added to your `$PATH` so you can use them as first class command line tools.
