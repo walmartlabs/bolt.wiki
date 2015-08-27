@@ -4,9 +4,11 @@ At @walmartlabs, we've gained major wins by splitting up react components into d
 
 Some of those wins are:
 
-- The ability to share common components through composability.
-- creating a developer experience.
-- And my personal favorite: a common architecture/file structure that made it easy to create new components quickly that could be easily groked by anyone who'd worked on at least one component. 
+- Allowing developers to work fast in small, manageable codebases
+- Ability to take dependencies on only necessary components
+- Components are on seperate release cycles
+- The ability to share common components through composability
+- And my personal favorite: a common architecture/file structure that made it easy to create new components quickly that could be easily groked by anyone who'd worked on at least one component.
 
 Overall, the wins were huge and the ability to focus on building react components was _glorious_.
 
