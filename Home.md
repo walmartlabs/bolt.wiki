@@ -1,4 +1,4 @@
-### Electrode Bolt: Making Building React Components Easier
+### Bolt: Making Building React Components Easier
 
 At @walmartlabs, we've gained major wins by splitting up react components into distributed libraries across git repositories instead of having a monolith. 
 
@@ -18,7 +18,7 @@ One problem did present itself in separating out components:
 
 This meant someone would have to go through, package by package and do minor (or major) updates to these configurations over and over again, but with potentially different results because of a bad "copy/pasta". 
 
-Enter [Bolt](https://github.com/walmartreact/electrode-bolt)!
+Enter [Bolt](https://github.com/walmartlabs/bolt)!
 
 Bolt was designed to do 3 things:
 
@@ -44,4 +44,4 @@ If you add scripts to _your project's_ `package.json`, `bolt` will opt for your 
 
 ## Environment Requirements
 
-The walmartreact team suggests using `nvm` as your node installation. With `nvm`, your global modules won't be saved to somewhere that requires `sudo`, so you won't ever have to `sudo npm install` something and any CLI tools in your project are added to your `$PATH` so you can use them as first class command line tools.
+The team suggests using `nvm` as your node installation. With `nvm`, your global modules won't be saved to somewhere that requires `sudo`, so you won't ever have to `sudo npm install` something and any CLI tools in your project are added to your `$PATH` so you can use them as first class command line tools.
